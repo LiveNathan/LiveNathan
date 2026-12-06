@@ -1,119 +1,64 @@
-# Full-Stack Java Developer Specializing in AV/Events Industry Software Solutions
+# Custom Software for AV Production Companies
 
-**20+ years AV industry experience + 4 years software development = Custom software that actually works for your business**
+I build custom software for AV production companies, drawing on more than 20 years of experience working in live production as an A1/SE.
 
-📍 Minneapolis, MN | 📧 nathan@sounddesignlive.com | 🔗 Available for custom projects
+My software work includes custom applications, Flex integrations, reporting, and tools that connect the systems AV teams already use.
 
----
+## Selected AV Software Work
 
-## 🎯 I Solve These Expensive Problems
+### TRex: Labor Management for Allied Productions
 
-> *"Adding humans in individually is incredibly time-consuming."* - Production Manager
+I independently built TRex for Allied Productions to improve its labor-booking workflow. The application integrates with Flex.
 
-> *"If a project gets postponed by a week and I need to change everyone's schedule, it would take me 42 clicks to change everyone's schedule."* - AV Company Owner
+The previous workflow involved delayed event imports, incorrect time fields, manual corrections, and contact information spread across Flex, Lasso, and Monday.com.
 
-> *"This 2.6 million dollar job took me a week to do just because of the manual input."* - Senior Project Manager
+TRex included:
 
-> *"We waste hundreds of hours a year on duplicating information between systems."* - Operations Manager
+- **Real-time Flex API integration** so event information was no longer limited to a once-daily import
+- **Correct time importing** using load-in and load-out times instead of trucking dates
+- **Contact consolidation** that moved Lasso contacts into Flex
+- **A crew calendar** for visual availability tracking
 
-**Sound familiar?** I build custom software that eliminates these workflow nightmares.
+Project managers could see labor assignments in Flex instead of repeatedly contacting the labor manager for crew information.
 
----
+### Flex Projects with SquareWave
 
-## 📈 Case Study: Allied Productions Labor Management System
+Through my work with SquareWave, I built custom reports and software for AV companies working with Flex. Projects included:
 
-**Timeline:** 4 months | **Industry:** AV Production & Event Management
+- An equipment-list importer
+- A daybook
+- A HubSpot integration
+- Custom reporting using SQL and Jaspersoft
 
-### 🔧 The Challenge: "A Time-Consuming Process with a Lot of Manual Data Entry"
+## Live Production and Pro Audio
 
-Allied Productions had a functional but tedious labor booking workflow. Jesse Andler (Labor Manager) was managing everything effectively, but spending significant time on repetitive manual tasks:
+Before focusing more of my time on software, I spent more than 20 years working in live production, primarily as an A1/SE.
 
-**The Daily Inefficiencies:**
-- **24-hour lag time** - Lasso only imported new events from Flex once per day
-- **Incorrect import data** - System pulled trucking dates instead of actual crew call times
-- **Manual corrections required** - Jesse had to fix dates and times for each event
-- **Scattered information** - Contacts spread across Flex, Lasso, and Monday without synchronization
-- **Annual manual updates** - Contractor information updated once yearly via Monday.com form, then manually entered
+I also created **Sound Design Live**, a podcast and publication for live sound professionals, which I produced for about 10 years. During that time I:
 
-> "We use a lot of different apps for what we do and that's part of the problem and I wish it was all on one app I wish it could all just be in one environment but it's not" - Jesse A., Labor Manager
+- Interviewed more than 60 people working in the audio industry
+- Published more than 200 articles for publications including Pro Sound News Europe, The Pro Audio Files, Soulsound, and SoundGirls
+- Reached 789,000 podcast downloads and 1.6 million YouTube views
 
-### 💡 The Solution: Streamlined Workflow with Real-Time Integration
+I have also built software for sound engineers, including:
 
-Rather than asking Allied to change their proven processes, I built a system that eliminated the manual inefficiencies while keeping their existing workflow intact.
+- [SubAligner](https://www.subaligner.com/), a subwoofer alignment tool
+- [Tracebook](https://trace-book.org/), a platform for sharing loudspeaker measurements
 
-**What I Built:**
+## Technical Work
 
-✅ **Real-time Flex API integration** - No more 24-hour delays  
-✅ **Automatic contact consolidation** - Programmatically moved all Lasso contacts to Flex  
-✅ **Correct time importing** - Load-in/load-out times instead of trucking dates  
-✅ **Stateless application** - No duplicate data management, just smart API calls  
-✅ **Intuitive crew calendar** - Visual availability tracking Jesse actually wanted to use
+My development work includes:
 
-### 🎯 The Results: Streamlined Daily Operations
+- **Backend:** Java, Spring Boot
+- **Frontend:** Vaadin, Thymeleaf, HTML, and CSS
+- **Data and integration:** SQL, REST APIs, and third-party system integrations
+- **Reporting:** SQL and Jaspersoft
+- **Architecture and delivery:** Test-driven development, domain-driven design, hexagonal architecture, Docker, and AWS
 
-**Impact:**
-- ⚡ **Eliminated repetitive data entry** - automatic sync between systems
-- 🔄 **All labor information centralized in Flex** - PMs can now access crew details directly instead of contacting Jesse
-- 🎯 **Familiar interface** - built to work naturally with existing AV workflows
-- 💼 **Reduced daily friction** - Jesse can focus on crew coordination instead of data management
+## Contact
 
-**The Process Transformation:**
+I'm based in Minneapolis, Minnesota.
 
-**Old way:** Email → Monday form → Lasso (with wrong times) → Manual corrections → PMs contact Jesse for labor info  
-**New way:** Allied Crew app → Real-time Flex updates → All stakeholders see current data
+For questions about software and workflows in the AV production industry, email me at [nathan@sounddesignlive.com](mailto:nathan@sounddesignlive.com).
 
-**Biggest win:** Project managers can now see labor assignments directly in Flex, eliminating the constant back-and-forth with Jesse for crew information.
-
----
-
-## 🛠 Featured Solutions
-
-### 📊 SubAligner - Sub Alignment Tool
-The fastest way for live sound engineers to perform system alignment with confidence.
-- [Live Demo](https://www.subaligner.com/) | Used by 220+ sound engineers worldwide
-- Download transfer function files and load them into your audio analyzer
-
-### 🎛 Audio Signal Processing Apps  
-Custom DSP solutions for pro audio applications
-- Frequency domain convolution with sample-accurate switching
-
-### 📝 B2B Demand Generation Tool
-AI-powered keyword research for marketing teams
-- Automated competitor analysis and content gap identification
-
----
-
-## 💡 Why AV Companies Choose Me
-
-**🎧 I speak your language** - 20 years as live sound engineer, I've been in your shoes  
-**⚡ Fast results** - Deep industry knowledge means no learning curve  
-**🔧 Full-stack capability** - From concept to deployment, I handle everything  
-**📊 Business-focused** - Solutions that save time and money, not just "cool tech"
-
----
-
-## 🔧 Technical Stack
-
-**Backend:** Java 24, Spring Boot, EclipseStore
-**Frontend:** Vaadin, Thymeleaf, HTML/CSS  
-**Architecture:** TDD, DDD, Hexagonal Architecture  
-**Deployment:** AWS, Docker, CI/CD pipelines  
-**Specialty:** Audio DSP, Loudspeaker measurements, System integrations
-
----
-
-## 📞 Ready to Eliminate Your Workflow Headaches?
-
-[📅 Book Your Free 30-Minute Consultation](https://tidycal.com/nathanlively/30-minute-meeting)
-
-Let's discuss your specific workflow challenges and how custom software can solve them.
-
----
-
-⭐ **Fun fact:** I transitioned from audio engineering to software development because I got tired of seeing AV companies struggle with terrible software. Now I build the tools I wish existed when I was running shows!
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=LiveNathan&show_icons=true&theme=dark)](https://github.com/LiveNathan)
-
----
-
-"The AV industry desperately needs better software. Let's build something amazing together."
+[Schedule a 30-minute conversation](https://tidycal.com/nathanlively/30-minute-meeting)
